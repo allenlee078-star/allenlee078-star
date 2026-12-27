@@ -9,7 +9,6 @@ Learning AI from zero, documenting the journey.
 ## 我在做什么
 
 - [AI Learning Diary](https://github.com/allenlee078-star/AI-Learning-Diary)：每天学一个东西，记一条
-- X：[@0xSpur](https://x.com/0xSpur)：分享 AI 学习心得和实测
 
 ## 我的原则
 
